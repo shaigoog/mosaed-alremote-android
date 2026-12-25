@@ -1,0 +1,8 @@
+build/
+dist/
+*.apk
+*.jks
+*.keystore
+.gradle/
+*.class
+/tmp/
