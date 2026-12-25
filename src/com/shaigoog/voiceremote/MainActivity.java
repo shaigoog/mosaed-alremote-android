@@ -153,7 +153,7 @@ public class MainActivity extends Activity {
 
         // Header
         TextView title = new TextView(this);
-        title.setText("مساعد الريموت");
+        title.setText("مساعد الريموت TV");
         title.setTextSize(26);
         title.setTypeface(Typeface.DEFAULT_BOLD);
         title.setTextColor(COLOR_NAVY);

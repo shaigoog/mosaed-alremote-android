@@ -19,7 +19,7 @@ DEX_DIR="${OUT_DIR}/dex"
 UNALIGNED_APK="${OUT_DIR}/app-unaligned.apk"
 ALIGNED_APK="${OUT_DIR}/app-aligned.apk"
 DIST_DIR="${ROOT_DIR}/dist"
-FINAL_APK="${DIST_DIR}/MosaedAlRemote-v1.7.0.apk"
+FINAL_APK="${DIST_DIR}/MosaedAlRemote-TV-v1.8.0.apk"
 KEYSTORE="${ROOT_DIR}/debug-voiceremote.jks"
 
 rm -rf "${OUT_DIR}"
@@ -32,11 +32,12 @@ echo "[2/5] Linking APK and generating R.java..."
 "${AAPT2}" link \
   -I "${ANDROID_JAR}" \
   --manifest "${ROOT_DIR}/AndroidManifest.xml" \
+  --custom-package com.shaigoog.voiceremote \
   --java "${GEN_DIR}" \
   --min-sdk-version 24 \
   --target-sdk-version 34 \
-  --version-code 9 \
-  --version-name 1.7.0 \
+  --version-code 18 \
+  --version-name 1.8.0 \
   --auto-add-overlay \
   -o "${UNALIGNED_APK}" \
   "${RES_ZIP}"

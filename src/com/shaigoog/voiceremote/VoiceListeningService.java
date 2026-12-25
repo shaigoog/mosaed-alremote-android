@@ -22,7 +22,7 @@ import java.util.ArrayList;
 import java.util.Locale;
 
 public final class VoiceListeningService extends Service {
-    public static final String ACTION_STOP = "com.shaigoog.voiceremote.ACTION_STOP";
+    public static final String ACTION_STOP = "com.shaigoog.voiceremote.tv.ACTION_STOP";
     private static final String CHANNEL_ID = "voice_remote_listening";
     private static final int NOTIF_ID = 2401;
     private static final long ACTIVE_WINDOW_MS = 10000L;

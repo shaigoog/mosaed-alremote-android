@@ -129,7 +129,7 @@ public final class AtvRemoteClient {
                 pairingOut = new BufferedOutputStream(sock.getOutputStream());
 
                 // 1. PairingRequest -> PairingRequestAck
-                AtvProtobuf.writeFramed(pairingOut, AtvProtobuf.buildPairingRequest("com.shaigoog.voiceremote", "مساعد الريموت"));
+                AtvProtobuf.writeFramed(pairingOut, AtvProtobuf.buildPairingRequest("com.shaigoog.voiceremote.tv", "مساعد الريموت TV"));
                 AtvProtobuf.ParsedPairing p1 = AtvProtobuf.parsePairing(AtvProtobuf.readFramed(pairingIn));
                 if (p1.status != AtvProtobuf.STATUS_OK && !p1.hasRequestAck) {
                     throw new IllegalStateException("رفض التلفزيون بدء الاقتران (status=" + p1.status + ")");
@@ -341,8 +341,8 @@ public final class AtvRemoteClient {
                             negotiated,
                             Build.MODEL != null ? Build.MODEL : "Android Phone",
                             Build.MANUFACTURER != null ? Build.MANUFACTURER : "Android",
-                            "com.shaigoog.voiceremote",
-                            "1.7.0"
+                            "com.shaigoog.voiceremote.tv",
+                            "1.8.0"
                         ));
                         configured = true;
                     }
